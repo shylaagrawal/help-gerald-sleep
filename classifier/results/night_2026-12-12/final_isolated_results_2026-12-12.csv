@@ -1,0 +1,5 @@
+event_id,centroid_timestamp,isolated_db_a,isolation_note,used_raw_peak_fallback,vehicle_confidence,top_class,exceeds_who_45db_threshold,raw_peak_db,raw_baseline_db
+0,2026-12-13T00:03:12.664,74.3,ok,False,0.1727,Vehicle,True,76.1,55.87
+1,2026-12-13T02:45:50.956,77.52,ok,False,0.1785,Vehicle,True,80.47,52.99
+2,2026-12-13T04:21:45.988,73.1,ok,False,0.1196,Silence,True,73.42,51.66
+3,2026-12-13T05:33:31.565,71.85,ok,False,0.0882,"Inside, small room",True,75.55,52.95

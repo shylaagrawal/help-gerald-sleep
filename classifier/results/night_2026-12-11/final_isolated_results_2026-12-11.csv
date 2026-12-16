@@ -1,0 +1,19 @@
+event_id,centroid_timestamp,isolated_db_a,isolation_note,used_raw_peak_fallback,vehicle_confidence,top_class,exceeds_who_45db_threshold,raw_peak_db,raw_baseline_db
+0,2026-12-12T00:05:36.657,77.17,ok,False,0.085,Silence,True,80.33,53.7
+1,2026-12-12T00:12:41.110,73.81,ok,False,0.1119,Silence,True,77.35,53.08
+2,2026-12-12T00:16:58.646,78.2,ok,False,0.1164,Silence,True,81.4,53.73
+3,2026-12-12T00:36:22.935,68.78,ok,False,0.0939,Silence,True,70.61,51.59
+4,2026-12-12T00:46:22.990,71.41,ok,False,0.1081,Silence,True,72.74,54.18
+5,2026-12-12T01:08:47.825,70.02,ok,False,0.0809,Silence,True,71.58,50.73
+6,2026-12-12T01:24:30.454,70.13,ok,False,0.1103,Silence,True,72.93,51.12
+7,2026-12-12T01:35:24.815,67.29,ok,False,0.0368,Silence,True,69.72,50.81
+8,2026-12-12T02:05:58.443,66.27,ok,False,0.0288,Silence,True,68.19,50.31
+9,2026-12-12T02:10:31.509,73.03,ok,False,0.1325,Silence,True,76.19,51.6
+10,2026-12-12T03:56:37.800,67.73,ok,False,0.0366,Silence,True,70.69,51.58
+11,2026-12-12T04:09:52.853,66.54,ok,False,0.091,Silence,True,69.7,50.88
+12,2026-12-12T04:13:05.861,66.66,ok,False,0.0993,Silence,True,68.28,50.88
+13,2026-12-12T04:36:24.992,68.71,ok,False,0.041,Silence,True,70.22,51.89
+14,2026-12-12T04:47:07.959,70.15,ok,False,0.0881,Silence,True,70.65,51.68
+15,2026-12-12T04:54:51.926,68.09,ok,False,0.0281,Tuning fork,True,69.92,52.38
+16,2026-12-12T05:29:40.509,73.09,ok,False,0.0639,Silence,True,75.65,54.06
+17,2026-12-12T06:18:48.586,76.96,ok,False,0.1021,Silence,True,81.59,52.57

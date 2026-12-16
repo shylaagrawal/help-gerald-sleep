@@ -1,0 +1,4 @@
+event_id,centroid_timestamp,isolated_db_a,isolation_note,used_raw_peak_fallback,vehicle_confidence,top_class,exceeds_who_45db_threshold,raw_peak_db,raw_baseline_db
+0,2026-11-26T00:11:45.755,75.1,ok,False,0.2222,Vehicle,True,77.5,57.02
+1,2026-11-26T05:48:48.795,70.16,ok,False,0.24,Vehicle,True,72.57,53.91
+2,2026-11-26T06:27:05.686,72.69,ok,False,0.1838,Vehicle,True,76.29,55.01

@@ -208,5 +208,145 @@
     "peak_isolated_db": 86.7,
     "violations_45db": 19,
     "avg_isolated_db": 74.1
+  },
+  {
+    "date": "2026-11-25",
+    "events": 3,
+    "peak_isolated_db": 75.1,
+    "violations_45db": 3,
+    "avg_isolated_db": 72.6
+  },
+  {
+    "date": "2026-11-26",
+    "events": 12,
+    "peak_isolated_db": 87.4,
+    "violations_45db": 12,
+    "avg_isolated_db": 77.8
+  },
+  {
+    "date": "2026-11-27",
+    "events": 22,
+    "peak_isolated_db": 78.8,
+    "violations_45db": 22,
+    "avg_isolated_db": 72.1
+  },
+  {
+    "date": "2026-11-28",
+    "events": 6,
+    "peak_isolated_db": 71.1,
+    "violations_45db": 6,
+    "avg_isolated_db": 69.2
+  },
+  {
+    "date": "2026-11-29",
+    "events": 9,
+    "peak_isolated_db": 83.8,
+    "violations_45db": 9,
+    "avg_isolated_db": 75.6
+  },
+  {
+    "date": "2026-11-30",
+    "events": 9,
+    "peak_isolated_db": 86.9,
+    "violations_45db": 9,
+    "avg_isolated_db": 77.6
+  },
+  {
+    "date": "2026-12-01",
+    "events": 10,
+    "peak_isolated_db": 83.6,
+    "violations_45db": 10,
+    "avg_isolated_db": 76.2
+  },
+  {
+    "date": "2026-12-02",
+    "events": 12,
+    "peak_isolated_db": 83.7,
+    "violations_45db": 12,
+    "avg_isolated_db": 77.1
+  },
+  {
+    "date": "2026-12-03",
+    "events": 14,
+    "peak_isolated_db": 85.2,
+    "violations_45db": 14,
+    "avg_isolated_db": 74.4
+  },
+  {
+    "date": "2026-12-04",
+    "events": 5,
+    "peak_isolated_db": 72.0,
+    "violations_45db": 5,
+    "avg_isolated_db": 69.3
+  },
+  {
+    "date": "2026-12-05",
+    "events": 7,
+    "peak_isolated_db": 81.3,
+    "violations_45db": 7,
+    "avg_isolated_db": 75.4
+  },
+  {
+    "date": "2026-12-06",
+    "events": 11,
+    "peak_isolated_db": 82.1,
+    "violations_45db": 11,
+    "avg_isolated_db": 74.9
+  },
+  {
+    "date": "2026-12-07",
+    "events": 11,
+    "peak_isolated_db": 83.1,
+    "violations_45db": 11,
+    "avg_isolated_db": 75.8
+  },
+  {
+    "date": "2026-12-08",
+    "events": 14,
+    "peak_isolated_db": 82.6,
+    "violations_45db": 14,
+    "avg_isolated_db": 74.7
+  },
+  {
+    "date": "2026-12-09",
+    "events": 17,
+    "peak_isolated_db": 83.8,
+    "violations_45db": 17,
+    "avg_isolated_db": 76.4
+  },
+  {
+    "date": "2026-12-10",
+    "events": 14,
+    "peak_isolated_db": 86.7,
+    "violations_45db": 14,
+    "avg_isolated_db": 75.6
+  },
+  {
+    "date": "2026-12-11",
+    "events": 18,
+    "peak_isolated_db": 78.2,
+    "violations_45db": 18,
+    "avg_isolated_db": 70.8
+  },
+  {
+    "date": "2026-12-12",
+    "events": 4,
+    "peak_isolated_db": 77.5,
+    "violations_45db": 4,
+    "avg_isolated_db": 74.2
+  },
+  {
+    "date": "2026-12-13",
+    "events": 10,
+    "peak_isolated_db": 79.3,
+    "violations_45db": 10,
+    "avg_isolated_db": 73.0
+  },
+  {
+    "date": "2026-12-15",
+    "events": 14,
+    "peak_isolated_db": 84.8,
+    "violations_45db": 14,
+    "avg_isolated_db": 76.2
   }
 ]

@@ -1,0 +1,23 @@
+event_id,centroid_timestamp,isolated_db_a,isolation_note,used_raw_peak_fallback,vehicle_confidence,top_class,exceeds_who_45db_threshold,raw_peak_db,raw_baseline_db
+0,2026-11-28T00:06:31.026,74.64,ok,False,0.14,Silence,True,78.33,51.99
+1,2026-11-28T00:07:36.733,71.34,ok,False,0.0928,Silence,True,72.74,54.86
+2,2026-11-28T00:14:54.712,69.98,ok,False,0.0917,Silence,True,72.28,50.49
+3,2026-11-28T00:29:18.559,74.41,ok,False,0.1266,"Inside, small room",True,78.13,51.81
+4,2026-11-28T00:40:13.453,68.73,ok,False,0.0621,Silence,True,70.82,51.21
+5,2026-11-28T01:09:36.372,68.2,ok,False,0.0256,Silence,True,70.57,50.59
+6,2026-11-28T01:14:00.202,69.64,ok,False,0.0899,Silence,True,71.65,51.38
+7,2026-11-28T01:16:21.044,65.65,ok,False,0.0446,Silence,True,66.65,50.32
+8,2026-11-28T01:49:06.520,75.47,ok,False,0.0804,Silence,True,79.83,51.26
+9,2026-11-28T02:01:31.137,73.06,ok,False,0.1477,Silence,True,76.45,51.43
+10,2026-11-28T02:04:25.199,70.35,ok,False,0.0884,Silence,True,73.43,52.49
+11,2026-11-28T02:14:08.396,78.77,ok,False,0.1551,Silence,True,83.93,51.55
+12,2026-11-28T04:09:16.496,71.4,ok,False,0.0781,Silence,True,72.68,50.49
+13,2026-11-28T05:00:28.814,68.73,ok,False,0.0803,Mechanical fan,True,70.75,52.19
+14,2026-11-28T06:11:27.475,67.78,ok,False,0.0325,Silence,True,68.94,51.65
+15,2026-11-28T06:12:17.069,69.61,ok,False,0.0528,Silence,True,71.09,52.19
+16,2026-11-28T06:16:00.580,75.85,ok,False,0.1718,Silence,True,79.22,52.11
+17,2026-11-28T06:17:57.855,72.98,ok,False,0.2977,Vehicle,True,76.29,58.38
+18,2026-11-28T06:18:08.663,76.06,ok,False,0.2933,Vehicle,True,79.58,59.45
+19,2026-11-28T06:18:45.777,77.45,ok,False,0.1567,Silence,True,79.84,61.0
+20,2026-11-28T06:24:50.093,78.24,ok,False,0.2199,Vehicle,True,84.07,52.21
+21,2026-11-28T06:27:50.388,68.42,ok,False,0.0872,Silence,True,69.97,51.34

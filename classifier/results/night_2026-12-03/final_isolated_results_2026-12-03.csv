@@ -1,0 +1,15 @@
+event_id,centroid_timestamp,isolated_db_a,isolation_note,used_raw_peak_fallback,vehicle_confidence,top_class,exceeds_who_45db_threshold,raw_peak_db,raw_baseline_db
+0,2026-12-04T00:36:41.992,68.68,ok,False,0.0704,"Inside, small room",True,70.32,52.26
+1,2026-12-04T00:54:10.610,68.6,ok,False,0.083,Silence,True,71.93,49.86
+2,2026-12-04T03:47:51.463,67.2,ok,False,0.1081,Silence,True,67.88,51.01
+3,2026-12-04T04:43:27.304,70.14,ok,False,0.1369,Silence,True,74.06,51.68
+4,2026-12-04T04:46:22.843,68.36,ok,False,0.054,Silence,True,69.6,51.99
+5,2026-12-04T05:34:16.571,71.24,ok,False,0.0959,Silence,True,72.34,52.61
+6,2026-12-04T05:50:46.492,75.94,ok,False,0.2556,Vehicle,True,77.48,58.84
+7,2026-12-04T06:14:38.851,78.06,ok,False,0.171,Vehicle,True,81.28,56.78
+8,2026-12-04T06:19:13.439,77.7,ok,False,0.2695,Vehicle,True,80.24,60.94
+9,2026-12-04T06:22:39.016,75.99,ok,False,0.2476,Vehicle,True,78.32,56.53
+10,2026-12-04T06:25:01.023,76.22,ok,False,0.1497,Silence,True,80.14,57.08
+11,2026-12-04T06:25:48.393,85.18,ok,False,0.2664,Vehicle,True,88.56,61.79
+12,2026-12-04T06:26:57.942,84.18,ok,False,0.2061,Vehicle,True,88.68,60.97
+13,2026-12-04T06:28:51.434,74.75,ok,False,0.1038,Silence,True,76.24,54.31
